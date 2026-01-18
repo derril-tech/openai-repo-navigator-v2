@@ -2,7 +2,6 @@
 
 **Powered by OpenAI GPT-4.1 + GitHub REST API**
 
-🌐 **[View Live Application](https://openai-repo-navigator.vercel.app)**
 
 > **Turn any GitHub repository into an intelligent, interactive conversation.** Paste a repo URL, ask questions like _"Where is auth handled?"_ or _"How does the routing work?"_ and get comprehensive answers with source files—in seconds. ⚡
 
@@ -245,9 +244,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-
-[Live Demo](https://openai-repo-navigator.vercel.app) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
